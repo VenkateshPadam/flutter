@@ -1,0 +1,8 @@
+
+Explanation / Approach:
+
+- Use a date picker (showDatePicker) to let the user choose the start date.
+- Once a start date is chosen, compute the end date programmatically by subtracting 29 days:
+    endDate = startDate.subtract(Duration(days: 29));
+- Optionally present the end date in a date picker (read-only) or simply display it in text.
+- This approach prevents the user from choosing an end date that does not satisfy the 29-day condition because the app controls endDate calculation.

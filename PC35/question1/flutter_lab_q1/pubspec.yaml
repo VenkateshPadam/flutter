@@ -1,0 +1,16 @@
+name: flutter_lab_q1_container_final
+description: Flutter program for creating a glowing gradient container
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+flutter:
+  uses-material-design: true

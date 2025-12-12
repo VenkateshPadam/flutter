@@ -1,0 +1,1 @@
+Slide animation project. Run flutter pub get then flutter run.

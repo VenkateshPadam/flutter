@@ -1,0 +1,9 @@
+
+Approach Explanation:
+
+1. Use a boolean flag to toggle UI:
+      bool showImage = true;
+2. When Button A is clicked → set flag true → show image.
+3. When Button B is clicked → set flag false → show text details.
+4. Place your image in assets folder and load using Image.asset().
+5. Display Name, Phone, Email inside a Column.

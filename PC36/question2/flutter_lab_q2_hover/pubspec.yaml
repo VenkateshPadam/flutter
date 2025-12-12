@@ -1,0 +1,16 @@
+name: flutter_lab_q2_animated_hover_text
+description: Animated text changes appearance on hover (web/desktop)
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+flutter:
+  uses-material-design: true

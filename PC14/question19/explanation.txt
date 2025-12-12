@@ -1,0 +1,6 @@
+Approach:
+
+- Use FormBuilder and FormBuilderTextField widgets as requested.
+- Use FormBuilderValidators for required, minLength, maxLength and email validation.
+- For phone number, a custom validator ensures the value contains exactly 10 digits (non-digit chars are ignored).
+- On submit, saveAndValidate() is called to trigger the validators and display errors inline.

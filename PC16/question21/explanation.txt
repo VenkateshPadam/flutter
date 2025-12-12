@@ -1,0 +1,9 @@
+
+Approach / Explanation:
+
+- Use GestureDetector to capture onPanStart, onPanUpdate and onPanEnd events.
+- Convert global positions to local positions using RenderBox for accurate drawing coordinates.
+- Store drawing points in a list; insert null as a separator between strokes when the user lifts the finger.
+- Use CustomPainter to draw lines between consecutive non-null points with a Paint configured for stroke width and round caps.
+- Background set to white by wrapping CustomPaint in a Container with color: Colors.white.
+- Clear button resets the points list and repaints the canvas.

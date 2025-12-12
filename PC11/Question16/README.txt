@@ -1,0 +1,1 @@
+Flutter result page logic based on true, wrong and total questions.

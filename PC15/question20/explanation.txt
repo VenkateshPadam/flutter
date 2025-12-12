@@ -1,0 +1,7 @@
+
+Explanation / Approach:
+
+- Use RotationTransition (as hinted) with an Animation<double> representing turns.
+- Use AnimationController.repeat() to make rotation continuous.
+- To change rotation direction, set the Tween's end value to 1.0 (clockwise) or -1.0 (anticlockwise), and re-create the animation.
+- A single button "Toggle Direction" is provided to switch between clockwise and anticlockwise. A separate start/stop button controls animation play/pause.

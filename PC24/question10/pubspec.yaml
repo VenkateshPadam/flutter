@@ -1,0 +1,28 @@
+
+name: riverpod_music_app
+description: Riverpod appBar+scaffold color changer with sound.
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.0.0
+  audioplayers: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/note1.mp3
+    - assets/note2.mp3
+    - assets/note3.mp3
+    - assets/note4.mp3
+    - assets/note5.mp3
+    - assets/note6.mp3
+    - assets/note7.mp3
+    - assets/note8.mp3
+    - assets/note9.mp3
+    - assets/note10.mp3
